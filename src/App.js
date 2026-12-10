@@ -11,7 +11,7 @@ import pause from "./img/circle-pause-regular-full.svg";
 import one from "./img/one.png";
 import birthdayPhoto from "./img/three.jpg";
 import four from "./img/four.png";
-
+import cake from "./img/gifts.jpg";
 import footerPhoto from "./img/cake_image.png";
 
 function App() {
@@ -78,7 +78,8 @@ function App() {
       audio.pause();
       setIsPlaying(false);
     } else {
-      audio.play()
+      audio
+          .play()
           .then(() => setIsPlaying(true))
           .catch(() => {});
     }
@@ -96,7 +97,8 @@ function App() {
       const audio = audioRef.current;
 
       if (audio) {
-        audio.play()
+        audio
+            .play()
             .then(() => setIsPlaying(true))
             .catch(() => {});
       }
@@ -126,6 +128,7 @@ function App() {
     return [...emptyDays, ...days];
   }, []);
 
+  // IMAGE ANIMATION
   const imgVariant = {
     hidden: { opacity: 0, scale: 0.92 },
     visible: {
@@ -166,8 +169,6 @@ function App() {
 
                 {/* INTRO YOZUVLARI */}
                 <div className="intro_text">
-
-
                   <h1>Taklifnoma</h1>
 
                   <div className="intro_ornament">
@@ -198,7 +199,6 @@ function App() {
               </motion.div>
           ) : (
               <div className="app">
-
                 {/* HERO */}
                 <section className="hero">
                   <div className="hero_overlay" />
@@ -453,16 +453,20 @@ function App() {
                     </div>
                   </div>
 
-                  <img
+                  <motion.img
                       src={birthdayPhoto}
                       className="cake_image"
                       alt="Birthday cake"
+                      variants={imgVariant}
+                      initial="hidden"
+                      whileInView="visible"
+                      viewport={{ once: true }}
                   />
                 </motion.section>
 
                 {/* FOOTER */}
                 <section className="footer">
-                  <div className="footer_top_line"></div>
+                  <div className="footer_top_line" />
 
                   <div className="footer_flower">✧</div>
 
@@ -485,21 +489,21 @@ function App() {
 
                   <div className="footer_date">
                     <span>15</span>
-                    <i></i>
+                    <i />
                     <span>12</span>
-                    <i></i>
+                    <i />
                     <span>2026</span>
                   </div>
 
                   <div className="footer_bottom">
-                    <span className="footer_bottom_line"></span>
+                    <span className="footer_bottom_line" />
                     <span className="footer_heart">♥</span>
-                    <span className="footer_bottom_line"></span>
+                    <span className="footer_bottom_line" />
                   </div>
 
                   <span className="footer_signature">
-    With love, see you there
-  </span>
+                With love, see you there
+              </span>
                 </section>
               </div>
           )}
