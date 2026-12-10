@@ -11,7 +11,7 @@ import pause from "./img/circle-pause-regular-full.svg";
 import one from "./img/one.png";
 import birthdayPhoto from "./img/three.jpg";
 import four from "./img/four.png";
-import cake from "./img/gifts.jpg";
+
 import footerPhoto from "./img/cake_image.png";
 
 function App() {
