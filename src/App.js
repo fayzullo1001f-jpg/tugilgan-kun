@@ -252,12 +252,12 @@ function App() {
                       <br />
                       Hurmatli mehmonimiz!
                       <br />
-                      Sizni Zaynabxon xoji onamiz tug‘ilgan kunlari
+                      Sizni Faridaxon xoji onamiz tug‘ilgan kunlari
                       munosabati bilan
-                      <strong> 15.12.2026 </strong>
+                      <strong> 11.12.2026 </strong>
                       kuni
                       <br />
-                      <strong>Versal</strong> restoraniga
+                      <strong>Grand</strong> restoraniga
                       <br />
                       samimiy davramizga taklif qilamiz.
                     </p>
